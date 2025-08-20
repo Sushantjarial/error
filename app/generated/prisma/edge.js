@@ -107,7 +107,7 @@ const config = {
       "value": "prisma-client-js"
     },
     "output": {
-      "value": "/Users/sushantjarial/Desktop/prisma-test/app/generated/prisma",
+      "value": "/home/sky/error/app/generated/prisma",
       "fromEnvVar": null
     },
     "config": {
@@ -116,17 +116,16 @@ const config = {
     "binaryTargets": [
       {
         "fromEnvVar": null,
-        "value": "darwin-arm64",
+        "value": "debian-openssl-3.0.x",
         "native": true
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "/Users/sushantjarial/Desktop/prisma-test/prisma/schema.prisma",
+    "sourceFilePath": "/home/sky/error/prisma/schema.prisma",
     "isCustomOutput": true
   },
   "relativeEnvPaths": {
-    "rootEnvPath": "../../../.env",
-    "schemaEnvPath": "../../../.env"
+    "rootEnvPath": null
   },
   "relativePath": "../../../prisma",
   "clientVersion": "6.14.0",
